@@ -17,5 +17,6 @@ Version | Erscheinungsdatum | Bemerkung
 [v1.3.0](https://github.com/Tronde/Raspi-SHT21/releases/tag/v1.3.0) | 28. Februar 2015 | Erweiterung um untere Grenzwerte
 [v1.4.0](https://github.com/Tronde/Raspi-SHT21/releases/tag/v1.4.0) | 31. Mai 2015 | E-Mail Versand von Logdateien
 [v1.5.0-beta](https://github.com/Tronde/Raspi-SHT21/releases/tag/v1.5.0-beta) | 23. Januar 2016 | Berechnung von Durchschnitts-, Minimum- und Maximum-Werten
+[v1.5.0](https://github.com/Tronde/Raspi-SHT21/releases/tag/v1.5.0) | 28. Januar 2016 | Finale Version 1.5.0
 [v2.0.0-beta](https://github.com/Tronde/Raspi-SHT21/releases/tag/v2.0.0-beta) | 5. Februar 2018 | Python-Version des Projekts mit neuem Setup-Skript
 v2.0.0 | _geplant_ | Portierung des Quelltexts nach Python und optionale Erweiterung um Funksensoren
