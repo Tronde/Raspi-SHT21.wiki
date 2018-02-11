@@ -39,3 +39,5 @@ Eine Anleitung zur Installation des Raspi-SHT21 v2 mit Hilfe des Setup-Skripts f
 ### Hinweise zur manuellen Einrichtung des Raspi-SHT21
 
 Läuft bereits eine Webanwendung auf dem Raspberry Pi, kann das Skript `setup.sh` nicht zur automatischen Einrichtung verwendet werden, da andernfalls eine vorhandene Konfiguration beschädigt wird.
+
+Dieser Abschnitt muss noch erstellt werden. Wenn Sie auf diese Hinweise angewiesen sind, schreiben Sie mir bitte eine Nachricht. Ich werde dann versuchen, die Informationen zeitnah zu ergänzen.
