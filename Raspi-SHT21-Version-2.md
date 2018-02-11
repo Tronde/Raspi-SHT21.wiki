@@ -3,7 +3,7 @@
 Der Raspberry Pi ist ein kleiner und kostengünstiger Einplatinencomputer. Über seine frei programmierbare GPIO-Schnittstelle lassen sich LEDs, Displays, Sensoren und andere Geräte ansteuern. Raspi-SHT21 ist ein Projekt, mit dem sich der Pi in einen Sensor zur Messung von Luftfeuchtigkeit und Temperatur verwandeln lässt. Die Version 2 dieses Projekts basiert auf der Software [SHT21-V1.0.zip](http://emsystech.de/download/SHT21-V1.0.zip) von Martin Steppuhn.
 
 ## Funktionen
-* Messung und Überwachung von Temperatur und Luftfeuchtigkeit, z.B. in:
+* Messung und Überwachung von Temperatur (-40 - 125°C) und Luftfeuchtigkeit (0 - 100% relative Luftfeuchtigkeit), z.B. in:
  * Serverräumen
  * Terrarien
  * Kühlräumen
@@ -32,3 +32,10 @@ Für den Betrieb werden ein Webserver und ein PHP-Interpreter benötigt. Wird de
 ## Beispielaufbau eines Raspi-SHT21
 ![example-raspi-sht21](https://www.my-it-brain.de/wordpress/wp-content/uploads/2018/02/Wz_Aufbau-Raspi-SHT21.jpg)
 ![attach-sht21-to-raspi](https://www.my-it-brain.de/wordpress/wp-content/uploads/2018/02/Wz_Anschluss-Raspi-SHT21.jpg)
+
+## Installation und Einrichtung des Raspi-SHT21 v2
+Eine Anleitung zur Installation des Raspi-SHT21 v2 mit Hilfe des Setup-Skripts findet sich in der Datei `README.md`, welche sich jeweils im Versions-Branch und den Archiv-Dateien, welche unter [https://github.com/Tronde/Raspi-SHT21/releases](https://github.com/Tronde/Raspi-SHT21/releases) heruntergeladen werden können.
+
+### Hinweise zur manuellen Einrichtung des Raspi-SHT21
+
+Läuft bereits eine Webanwendung auf dem Raspberry Pi, kann das Skript `setup.sh` nicht zur automatischen Einrichtung verwendet werden, da andernfalls eine vorhandene Konfiguration beschädigt wird.
